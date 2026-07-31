@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "clm-stereo-audit: a primary-artifact audit of stereochemistry handling in pretrained chemical foundation models"
+message: "If you use this dataset or tool, please cite it."
+type: software
+authors:
+  - family-names: "Kaplan"
+    given-names: "Nate"
+repository-code: "https://github.com/natek0/clm-stereo-audit"
+license: MIT
+keywords:
+  - cheminformatics
+  - chemical language models
+  - stereochemistry
+  - SMILES
+  - model documentation
+  - reproducibility

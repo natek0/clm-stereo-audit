@@ -1,0 +1,13 @@
+stereo_class,description,n_members,distinct_isomeric,distinct_non_isomeric,distinguishable_before_stripping,collapses_to_one,canonical_non_isomeric
+enantiomers,alanine R/S,2,2,1,True,True,CC(N)C(=O)O
+enantiomers,ibuprofen R/S,2,2,1,True,True,CC(C)Cc1ccc(C(C)C(=O)O)cc1
+diastereomers,"threonine, all four stereoisomers",4,4,1,True,True,CC(O)C(N)C(=O)O
+E/Z,2-butene cis/trans,2,2,1,True,True,CC=CC
+meso,"tartaric acid R,R / S,S / meso",3,3,1,True,True,O=C(O)C(O)C(O)C(=O)O
+mixed,tetrahedral + double-bond in one molecule,4,4,1,True,True,CC=CC(C)O
+non-carbon,sulfoxide S-stereocenter (omeprazole-like),2,2,1,True,True,CS(=O)Cc1ccccn1
+non-carbon,phosphorus stereocenter,2,2,1,True,True,CCCP(C)(=O)CC
+non-carbon,quaternary ammonium N-stereocenter,2,2,1,True,True,CCCC[N+](C)(CC)CCC
+isotopes,acetic acid + 13C and 14C isotopologues,3,3,1,True,True,CC(=O)O
+isotopes,anisole + d3 isotopologue,2,2,2,True,False,COc1ccccc1
+axial,BINOL atropisomers,2,1,1,False,False,Oc1ccc2ccccc2c1-c1c(O)ccc2ccccc12

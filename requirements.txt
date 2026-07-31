@@ -1,0 +1,3 @@
+# The audit tool and the count reader use only the Python standard library.
+# matplotlib is needed only to regenerate the figure.
+matplotlib>=3.7

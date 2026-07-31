@@ -1,0 +1,13 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install pytest rdkit matplotlib
+      - run: pytest tests/ -q
+      - run: python src/collapse_experiment.py
+      - run: python src/stereo_audit.py data/molformer_token_counts.csv
