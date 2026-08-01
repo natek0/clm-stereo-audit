@@ -1,6 +1,6 @@
 # What chemical foundation models actually do with stereochemistry
 
-**A primary-artifact audit of MoLFormer, GP-MoLFormer and SMI-TED — plus a reusable tool, and the first public release of MoLFormer's pretraining token-frequency table.**
+**A primary-artifact audit of MoLFormer, GP-MoLFormer and SMI-TED — plus a reusable tool, and a release of MoLFormer's pretraining token-frequency table, which we are not aware of being published before.**
 
 ---
 
