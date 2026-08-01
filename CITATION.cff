@@ -6,6 +6,8 @@ authors:
   - family-names: "Kaplan"
     given-names: "Nate"
 repository-code: "https://github.com/natek0/clm-stereo-audit"
+doi: "10.5281/zenodo.21730466"
+version: "1.0.0"
 license: MIT
 keywords:
   - cheminformatics

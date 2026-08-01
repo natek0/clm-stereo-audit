@@ -161,7 +161,18 @@ This is an audit, not a research contribution, and several groups have worked ad
 
 ## Verification status
 
-All claims verified against primary artifacts. Model cards archived to the Wayback Machine; snapshot URLs in `docs/FINDINGS.md`. Repository state and dates recorded there. Issues filed upstream:
+All claims verified against primary artifacts on 31 July 2026, at `IBM/molformer` commit `3b9ac434db387fadf2cf99b99def654cbf193841` and `IBM/materials` commit `dc01519f434c0c10227a1d1955cd8a025b136151`.
+
+Permanent commit pinned copies of the quoted model cards (HuggingFace model repositories are git repositories, so these URLs are immutable):
+
+- [MoLFormer-XL-both-10pct @ 361063d](https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct/blob/361063d0ad524ef77cf39b08469f6be770dc550f/README.md)
+- [GP-MoLFormer-Uniq @ 6eca879](https://huggingface.co/ibm-research/GP-MoLFormer-Uniq/blob/6eca879581e2302b4e1ab07bb02908636bddb4a2/README.md)
+
+Internet Archive snapshot of the MoLFormer-XL card, 31 July 2026: [web.archive.org](https://web.archive.org/web/20260731225802/https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct)
+
+Archived release: [Zenodo DOI 10.5281/zenodo.21730466](https://doi.org/10.5281/zenodo.21730466)
+
+Issues filed upstream:
 
 - `IBM/molformer` — model-card pull request: [link once filed]
 - `IBM/materials` — issue: [link once filed]

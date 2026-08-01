@@ -34,6 +34,17 @@ Corpus total **47,163,650,949** token occurrences. 56 `@`-bearing types totallin
 
 The same false sentence appears character-for-character on the `ibm-research/GP-MoLFormer-Uniq` card. **[V2 — tool-reported, huggingface.co proxy-blocked]**
 
+**Permanent records of the quoted model cards.** HuggingFace model repositories are git repositories, so a blob URL pinned to a commit SHA is immutable and cannot change even if the card is later edited. This is a stronger record than a third party mirror, because it is the canonical source under its own version control.
+
+- MoLFormer-XL-both-10pct, commit `361063d0ad524ef77cf39b08469f6be770dc550f` (card last modified 2026-07-23):
+  https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct/blob/361063d0ad524ef77cf39b08469f6be770dc550f/README.md
+- GP-MoLFormer-Uniq, commit `6eca879581e2302b4e1ab07bb02908636bddb4a2` (card last modified 2025-05-01):
+  https://huggingface.co/ibm-research/GP-MoLFormer-Uniq/blob/6eca879581e2302b4e1ab07bb02908636bddb4a2/README.md
+
+Both were confirmed on 1 August 2026 to contain, under Training Details → Data, the sentence: "Molecules were canonicalized with RDKit prior to training and isomeric information was removed."
+
+Additionally, an Internet Archive snapshot of the MoLFormer-XL card was captured on 31 July 2026: https://web.archive.org/web/20260731225802/https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct. The Internet Archive currently reports limitations archiving huggingface.co, so the commit pinned URLs above are the primary record.
+
 ### 1.2 The stripping is real, but at fine-tuning [V1]
 
 `normalize_smiles(smi, canonical=True, isomeric=False)` is hardcoded at `finetune/finetune_pubchem_light.py:344`, `finetune/finetune_pubchem_light_classification.py:374`, and `finetune/finetune_pubchem_light_classification_multitask.py:407`, applied to every MoleculeNet dataset. Not a flag.
